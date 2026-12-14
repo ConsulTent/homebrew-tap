@@ -5,22 +5,22 @@ class Mcpcli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ConsulTent/mcpcli/releases/download/v1.6.1/mcp-darwin-arm64"
-      sha256 "bce21ec59d0b50e465939b2db0c32111cf4efc22e83d603df8e4e207e29bb7fc"
+      url "https://github.com/ConsulTent/mcpcli/releases/download/v1.6.2/mcp-darwin-arm64"
+      sha256 "d07b7030147a58fd28d05039aac9a9ebad143a436b1562726f2894e6726adef0"
     end
     on_intel do
-      url "https://github.com/ConsulTent/mcpcli/releases/download/v1.6.1/mcp-darwin-amd64"
-      sha256 "9fbab3e7f125422a6a2cfa5bb193406801a16e78d4ab2e5ff6249c1902eff99d"
+      url "https://github.com/ConsulTent/mcpcli/releases/download/v1.6.2/mcp-darwin-amd64"
+      sha256 "086e4ea824bcc96f157afcaaeb8af2027368b8310ea9ae32f9834bc5edf6b41f"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/ConsulTent/mcpcli/releases/download/v1.6.1/mcp-linux-arm64"
-      sha256 "5a14a293506579eb1e839144223e8be05550c5d520891315c2f14d534f00c793"
+      url "https://github.com/ConsulTent/mcpcli/releases/download/v1.6.2/mcp-linux-arm64"
+      sha256 "4725125e955cbfbcd8ae8a4e6f12fe8064f259eac10b29fbc44c53dd192214d9"
     end
     on_intel do
-      url "https://github.com/ConsulTent/mcpcli/releases/download/v1.6.1/mcp-linux-amd64"
-      sha256 "6219f9eb7d208a359f1b85f06006bab24d82d184f14bbe9d2bdb8664e4695cc6"
+      url "https://github.com/ConsulTent/mcpcli/releases/download/v1.6.2/mcp-linux-amd64"
+      sha256 "72f759746d0588c2dd8a98de437460077061300c13c87b2a791c5c79f0cafe09"
     end
   end
 
