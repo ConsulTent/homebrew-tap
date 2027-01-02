@@ -5,8 +5,8 @@ class Mcpcli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ConsulTent/mcpcli/releases/download/v1.6.2/mcp-darwin-arm64"
-      sha256 "d07b7030147a58fd28d05039aac9a9ebad143a436b1562726f2894e6726adef0"
+      url "https://github.com/ConsulTent/mcpcli/archive/refs/tags/v1.7.0.tar.gz"
+      sha256 "4411cc6aedbbd3b8cda7cf2660ad7586e56b59e5954000d80ea1b5ecd2164428"
     end
     on_intel do
       url "https://github.com/ConsulTent/mcpcli/releases/download/v1.6.2/mcp-darwin-amd64"
